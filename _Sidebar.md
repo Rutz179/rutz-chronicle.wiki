@@ -1,0 +1,21 @@
+**English**
+- [Home](Home)
+- [Getting started](Getting-Started)
+- [Export window](Export-Window)
+- [Site and archive](Site-and-Archive)
+- [Reading logs](Reading-Logs)
+- [Old logs](Old-Logs)
+- [Settings](Settings)
+- [FAQ](FAQ)
+- [Macros & API](Macros-and-API)
+
+**한국어**
+- [안내](한국어-안내)
+- [시작하기](시작하기)
+- [내보내기 창](내보내기-창)
+- [사이트와 보관함](사이트와-보관함)
+- [기록 읽기](기록-읽기)
+- [예전 기록](예전-기록)
+- [설정](설정)
+- [자주 묻는 질문](자주-묻는-질문)
+- [매크로와 API](매크로와-API)
